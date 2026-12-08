@@ -1,7 +1,7 @@
 {
   "description": "Generate user-flow diagrams from artboards in Sketch.",
   "disableCocoaScriptPreprocessor": true,
-  "version": "2.3.9",
+  "version": "2.3.10",
   "author": "Aby Nimbalkar",
   "commands": [
     {
@@ -213,7 +213,7 @@
       "identifier": "actionHandler"
     }
   ],
-  "appcast": "https://raw.githubusercontent.com/abynim/UserFlows/v2/appcast.xml",
+  "appcast": "https://raw.githubusercontent.com/94smart/UserFlows/v2/appcast.xml",
   "homepage": "https://abynim.github.io/UserFlows",
   "identifier": "com.abynim.sketchplugins.userflows",
   "icon": "icon.png",

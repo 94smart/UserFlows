@@ -6,6 +6,17 @@
     <description>Generate flow diagrams from Artboards in Sketch</description>
     <language>en</language>
     <item>
+      <title>UserFlows 2.3.10</title>
+      <description>
+        <![CDATA[
+          <ul>
+            <li>Fork fix: preload CoreFoundation so the plugin works again on macOS 13+ with Sketch versions before 93 (fixes "No structure encoding found for CGRect").</li>
+          </ul>
+        ]]>
+      </description>
+      <enclosure url="https://github.com/94smart/UserFlows/archive/v2.zip" sparkle:version="2.3.10" />
+    </item>
+    <item>
       <title>UserFlows 2.3.9</title>
       <description>
         <![CDATA[
